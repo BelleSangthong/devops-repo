@@ -7,3 +7,9 @@ param planName = 'asp-waypoint-${name}'
 param planSku = 'P0v3'
 param appName = 'app-waypoint-${name}'
 param linuxFxVersion = 'NODE|24-lts'
+
+param sqlServerName = 'sql-waypoint-${name}'
+param sqlDatabaseName = 'sqldb-waypoint-${name}'
+param sqlAdminLogin = 'waypointadmin'
+
+param sqlAdminPassword = readEnvironmentVariable('SQL_ADMIN_PASSWORD')
