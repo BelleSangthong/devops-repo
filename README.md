@@ -27,4 +27,5 @@ Run the tests with `npm test`. See [Waypoint application notes](WAYPOINT.md) for
 - [Delivery analysis](docs/01-delivery-analysis.md)
 - [Branching strategy](docs/02-branching-strategy.md)
 - [CI pipeline](docs/03-ci-pipeline.md)
+- [Runbook](docs/runbook.md)
 - [Incident report](docs/incident-report.md)
