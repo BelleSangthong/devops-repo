@@ -26,6 +26,8 @@ Waypoint is a URL shortener running on Azure App Service as `app-waypoint-belle`
 
 ## Evidence
 
+On 2026-11-15, a push to `main` automatically built, tested, and deployed commit `517d4e5` to App Service. Its smoke test passed. The next deployment, for commit `69b9396`, failed its smoke test. [Successful automatic deployment](https://github.com/BelleSangthong/devops-repo/actions/runs/43749644106) · [Failed smoke test](https://github.com/BelleSangthong/devops-repo/actions/runs/43752588753)
+
 2026-11-15: Commit `32e250a` reverted the change that reported health from the environment. The App Service workflow at the time deployed the revert on push to `main`. Its smoke test received HTTP 200 from `/health` on attempt 2 and checked for the revert commit SHA. [Rollback run](https://github.com/BelleSangthong/devops-repo/actions/runs/43754177389)
 
 See also the [incident report](incident-report.md) for a separate Container Apps deployment failure and its fix.
