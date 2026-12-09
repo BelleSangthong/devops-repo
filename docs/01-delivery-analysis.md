@@ -46,7 +46,7 @@ The first two waiting times are explicitly given in the case. The third one cann
 - **Deployment frequency:** approximately once per month, based on the monthly release window.
 - **Lead time for changes:** long, mainly because changes spend a significant amount of time waiting between stages. The exact lead time cannot be calculated because the waiting time for the monthly release window is not given.
 - **Change failure rate:** approximately 25%, using next-day interventions as an indicator of failed releases in this case.
-- **Time to restore service:** 6 hours, based on the manual rollback time.
+- **Time to restore service:** the 6-hour manual rollback is an estimate for the recovery work. The case does not give the total time from the start of user impact to service restoration.
 
 The DORA metrics show that the delivery process has significant waiting time and that changes sometimes require follow-up work after release.
 
